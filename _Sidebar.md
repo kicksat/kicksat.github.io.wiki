@@ -2,26 +2,37 @@
 
 **General**
 * [[About Kicksat]]
-* [DHIS2 FAQ](https://github.com/LogicalOutcomes/DHIS2-FAQ/wiki)
-* [Ask for Help](https://github.com/LogicalOutcomes/dhis2-templates/wiki/Ask-for-Help:-Meet-the-DHIS2-community)
-* [DHIS2 Curriculum](https://github.com/LogicalOutcomes/DHIS2-Curriculum/wiki)
+* [DHIS2 FAQ]()
+* [Ask for Help]()
+* [DHIS2 Curriculum]()
+* [[Data Budget]]
 
 **Software**
-* [Training Resources](https://github.com/LogicalOutcomes/dhis2-templates/wiki/DHIS2-Training-Resources)
-* [Curriculum Workbook and Answerbook](https://github.com/LogicalOutcomes/DHIS2-Curriculum)
-_*compatible with versions 2.28 and earlier*_
-* [Requirements Questionnaire](https://github.com/LogicalOutcomes/dhis2-templates/blob/master/DHIS2%20Requirements%20Questionnaire%20-%20Generic%20(3).docx)
+* [Training Resources]()
+* [Curriculum Workbook and Answerbook]()
+* [[Interfacing with the HopeRF]]
+* [[SD Card Log Notes]]
+* [[Burn Wires]]
 
 **Hardware**
-* [Metadata and Indicators](https://github.com/LogicalOutcomes/dhis2-templates/wiki/Metadata-and-Indicators)
-* [[DHIS2 Data Import Tool]]
-* [LimeSurvey-DHIS2 plugin](https://github.com/LogicalOutcomes/dhis2-templates/wiki/LimeSurvey-DHIS2-Plugin)
+* [Metadata and Indicators]()
+* [[Power Notesl]]
+* [LimeSurvey-DHIS2 plugin]()
+
+**Groundstation**
+* [[Radio Info]]
+* [[Status Byte]]
+* [[Setting Up A Ground Station]]
+* [[Installing GNU Radio (Ubuntu)]]
+* [[Installing GNU Radio (VMWare)]]
+* [[Installing GNU Radio (Windows)]]
 
 **Tutorials**
 * [[KMB Hookup Guide]]
 
 **Errata**
-* [[KMB Hookup Guide]]
+* [[Software]]
+* [[Hardware]]
 
 
 
