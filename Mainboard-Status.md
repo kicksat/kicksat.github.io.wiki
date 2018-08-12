@@ -3,7 +3,7 @@
 ![](https://github.com/kicksat/mainboard/blob/master/cam/20180624_201043.jpg)
 
 |  Board    |  Status  |  Purpose  |  Configuration  |
-|  ---     |   :---:  |  ---     |    ---   	     |
+|  ---     |   ---  |  ---     |    ---   	     |
 | KMB-20  | ![](https://placehold.it/15/f03c15/000000?text=+) retired| Initial hardware checkout| Weird everything! Scary!|
 | KMB-21A | ![](https://placehold.it/15/c5f015/000000?text=+) Active| Software development   								|Moderate Abuse<ul><li>- [x] SAMD21</li><li>- [x] Regulator</li><li>- [ ] Battery Charger</li><li>- [ ] Barrel Jack</li><li>- [x] Radio</li><li>- [x] IMU</li><li>- [ ] Magnetometer</li><li>- [x] GPS</li><li>- [ ] Watchdog</li><li>- [x] SD Card</li><li>- [x] Radio SMA</li><li>- [x] GPS SMA (x2)</li><li>- [x] Burn Wire Circuits</li><li>- [x] Relays</li><li>- [ ] MRAM</li><li>- [ ] Sensor Payloads</li></ul> |
 | KMB-21B | ![](https://placehold.it/15/c5f015/000000?text=+) Active| Software development  								|Moderate Abuse<ul><li>- [x] SAMD21</li><li>- [x] Regulator</li><li>- [ ] Battery Charger</li><li>- [x] Barrel Jack</li><li>- [x] Radio</li><li>- [x] IMU</li><li>- [ ] Magnetometer</li><li>- [ ] GPS</li><li>- [ ] Watchdog</li><li>- [x] SD Card</li><li>- [x] Radio SMA</li><li>- [ ] GPS SMA (x2)</li><li>- [x] Burn Wire Circuits</li><li>- [x] Relays</li><li>- [ ] MRAM</li><li>- [ ] Sensor Payloads</li></ul> |
