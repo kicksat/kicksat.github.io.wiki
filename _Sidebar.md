@@ -2,6 +2,7 @@
 
 **General**
 * [[About Kicksat]]
+* [[Radio Info]]
 * [[Data Budget]]
 
 **Software**
@@ -10,11 +11,11 @@
 * [[Burn Wires]]
 
 **Hardware**
+* [[Mainboard Status]]
 * [[Power Notes]]
 
 
 **Groundstation**
-* [[Radio Info]]
 * [[Status Byte]]
 * [[Setting Up A Ground Station]]
 * [Installing GNU Radio (Ubuntu)](https://github.com/kicksat/kicksat.github.io/wiki/Installing-GNURadio-(Ubuntu))
@@ -22,7 +23,7 @@
 * [Installing GNU Radio (Windows)](https://github.com/kicksat/kicksat.github.io/wiki/Installing-GNURadio-(Windows))
 
 **Tutorials**
-* [[KMB Hookup Guide]]
+* [[Flashing the Bootloader]]
 
 **Errata**
 * [[Software]]
