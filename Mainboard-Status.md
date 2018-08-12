@@ -1,10 +1,7 @@
 ## Board Summary
 
-<br>
-<br>
-<img src="https://github.com/kicksat/mainboard/blob/master/cam/20180624_201043.jpg">
-<br>
-<br>
+![](https://github.com/kicksat/mainboard/blob/master/cam/20180624_201043.jpg)
+
 |  Board    |  Status  |  Purpose  |  Configuration  |
 |    :--- 	|   :---:  |    :---   |    :---   		 |
 | KMB-20  | ![](https://placehold.it/15/f03c15/000000?text=+) retired	 | Initial hardware checkout 							| Weird everything! Scary! |
