@@ -3,7 +3,7 @@
 You may find disabling the WDT helpful during software development/troubleshooting. Located on the backside of the mainboard, the WDT (ref designator U1) can be enabled/disabled with an easy hardware modification.
 
 <p align="middle">
-<img src="<img width="700" src="https://github.com/kicksat/FlightBoards/blob/master/past%20revisions/KMB-22/WDT_Disable.PNG"></br>"></br>
+<img width="700" src="https://github.com/kicksat/FlightBoards/blob/master/past%20revisions/KMB-22/WDT_Disable.PNG"></br>"></br>
 </p>
 
 The WDT is enabled by default. 
@@ -15,5 +15,5 @@ The WDT can also be re-enabled by removing the solder bridge to "GND" and making
 The schematical representation of this circuit is shown below.
 
 <p align="middle">
-<img src="<img width="700" src="https://github.com/kicksat/FlightBoards/blob/master/past%20revisions/KMB-22/WDT_Sch.PNG">
+<img width="700" src="https://github.com/kicksat/FlightBoards/blob/master/past%20revisions/KMB-22/WDT_Sch.PNG">
 </p>
