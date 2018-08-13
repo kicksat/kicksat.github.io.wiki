@@ -23,6 +23,7 @@
 * [Installing GNU Radio (Windows)](https://github.com/kicksat/kicksat.github.io/wiki/Installing-GNURadio-(Windows))
 
 **Tutorials**
+* [[Disabling the WDT]]
 * [[Flashing the Bootloader]]
 
 **Errata**
