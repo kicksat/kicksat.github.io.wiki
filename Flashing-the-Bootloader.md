@@ -2,9 +2,9 @@
 
 Set up JLink pins as shown in the photos.
 
-![](https://github.com/kicksat/FlightSoftware/blob/master/KickSat-2/libraries/Tutorial%20Images/flash1.PNG)
+![](https://github.com/kicksat/kicksat.github.io/flash1.PNG)
 
-![](https://github.com/kicksat/FlightSoftware/blob/master/KickSat-2/libraries/Tutorial%20Images/flash2.PNG)
+![](https://github.com/kicksat/kicksat.github.io/flash2.PNG)
 
 Power with micro usb and then plug in JLink. Open Atmel Studio.
 
