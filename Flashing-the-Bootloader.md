@@ -32,7 +32,7 @@ Select Memories from the toolbar on the left.
 
 Copy the path for the bootloader code into the flash field. This can be any bootloader code but we have been using the Sparkfun bootloader located in the bootloaders folder of the github.
 
-C:\Users\<username>\Documents\GitHub\FlightSoftware\KickSat-2\bootloader\SparkfunBootloader.h
+C:\Users\username\Documents\GitHub\KickSatBoards-ArduinoIDE\bootloaders\kicksat_adafruit_samd_feather\samd21_kicksat.hex
 
 ![](https://github.com/kicksat/kicksat.github.io/blob/master/flash7.PNG)
 
