@@ -1,4 +1,3 @@
-# KickSat Arduino Boards
 
 This repository contains support for the KickSat boards. This tutorial and repo are cloned and modified from the SparkFun GitHub repo. So everything will say "sparkfun". The only difference is that our boards will say "KickSat"
 
@@ -11,7 +10,7 @@ To add board support for our products, start Arduino and open the Preferences wi
 	https://raw.githubusercontent.com/kicksat/BoardManager-ArduinoIDE/master/IDE_BoardManager/package_kicksat_index.json
 	https://raw.githubusercontent.com/kicksat/BoardManager-ArduinoIDE/master/IDE_BoardManager/package_sprites_index.json
 
-![Location of Additional Boards Manager URL input field](README-Images/prefs-arrow.png)
+![](https://github.com/kicksat/kicksat.github.io/blob/master/boards1.png)
 
 If there is already an URL from another manufacturer in that field, click the button at the right end of the field. This will open an editing window allowing you to paste the above URL onto a new line.
 
@@ -19,11 +18,11 @@ If there is already an URL from another manufacturer in that field, click the bu
 
 Open the Boards Manager window by selecting **Tools** > **Board**, scroll to the top of the board list, and select **Boards Manager**.
 
-![Boards Manager Menu](README-Images/manager-menu.png)
+![](https://github.com/kicksat/kicksat.github.io/blob/master/boards2.png)
 
 If you type "sparkfun" (without quotes) into the "filter your search" field, you will see options to install SparkFun's AVR and ESP board files. Click in the desired box, and click the "Install" button that appears. Once installed, the boards will appear at the bottom of the board list.
 
-![Sparkfun Boards](README-Images/sparkfunboards.png)
+![](https://github.com/kicksat/kicksat.github.io/blob/master/boards3.png)
 
 ### SAMD Installation Instructions
 
@@ -33,11 +32,11 @@ Open the Boards Manager window by selecting **Tools** > **Board**, scroll to the
 
 Click anywhere in the "Arduino SAMD Boards" box, and click "Install". This is a large installation and will take a while.
 
-![Arduino SAMD Boards](README-Images/manager-arrow.png)
+![](https://github.com/kicksat/kicksat.github.io/blob/master/boards4.png)
 
 Now click anywhere in the "SparkFun SAMD Boards" box, and click "Install". This is a small installation and will happen much faster.
 
-![SparkFun SAMD Boards](README-Images/manager-arrow2.png)
+![](https://github.com/kicksat/kicksat.github.io/blob/master/boards5.png)
 
 You're now ready to use the boards. They will appear at the bottom of the board list.
 
