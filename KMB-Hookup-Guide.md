@@ -17,6 +17,7 @@ Before trying to talk to the radio or GPS make sure you have an antenna installe
 The GPS needs two patch antennas
 
 The radio needs an antenna with an SMA jack
+![](https://github.com/kicksat/kicksat.github.io/blob/master/kmb%20with%20antenna.JPG)
 
 ***Flash the Bootloader***
 
