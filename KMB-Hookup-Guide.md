@@ -26,3 +26,22 @@ If the bootloader is not already flashed, follow the tutorial below to flash the
 
 ***Upload Code!***
 
+Set up your Arduino to recognize KickSat boards with the tutorial below
+
+[Setting up KickSat Arduino Boards](https://github.com/kicksat/kicksat.github.io/wiki/Setting-up-KickSat-Arduino-Boards)
+
+Select the appropriate KickSat mainboard version
+
+![](https://github.com/kicksat/kicksat.github.io/blob/master/arduino%20board%20selection.PNG)
+
+Make sure your USB is plugged in and select the correct serial port
+
+![](https://github.com/kicksat/kicksat.github.io/blob/master/port%20selection.PNG)
+
+Then click upload! 
+
+![](https://github.com/kicksat/kicksat.github.io/blob/master/upload!.PNG)
+
+Your code should be ready to go!
+
+Note: although not recommended, you can flash arduino code directly from the JTag. Simply compile your arduino file with verbose output and follow the instructions for flashing the bootloader. Paste the filepath for the .hex file instead of the bootloader.hex and uncheck erase flash before programming. 
