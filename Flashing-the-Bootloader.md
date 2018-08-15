@@ -2,7 +2,7 @@
 
 Set up JLink pins as shown in the photos.
 
-![](https://github.com/kicksat/kicksat.github.io/flash1.PNG)
+![](https://github.com/kicksat/kicksat.github.io%20Images/flash1.PNG)
 
 ![](https://github.com/kicksat/kicksat.github.io/flash2.PNG)
 
