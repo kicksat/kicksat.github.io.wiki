@@ -311,9 +311,11 @@ The folder structure of the core archive is slightly different from the standard
 
 After adding Boards Manager support for your boards, please share the JSON index file URL on the [Unofficial list of 3rd party boards support urls](https://github.com/arduino/Arduino/wiki/Unofficial-list-of-3rd-party-boards-support-urls).
 
+## Instructions to update KickSat boards (on Windows)
 
+[Update JSON](https://github.com/kicksat/kicksat.github.io/wiki/Update-KickSat-Json)
 
-## Instructions to update KickSat boards (on Windows) (the manual way - outdated)
+## Instructions to manually update KickSat boards (on Windows) (outdated)
 
 1. Pack the "kicksat" board folder into a zip file in "kicksat_boards.X.X.zip", replacing X.X with the version number
 2. Move the file "kicksat_boards.X.X.zip" to "/BoardManager-ArduinoIDE/IDE_BoardManager/"
